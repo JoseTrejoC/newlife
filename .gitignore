@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Laravel backend
+newlife-api/vendor
+newlife-api/node_modules
+newlife-api/.env
+newlife-api/public/storage
+newlife-api/storage/*.key
+newlife-api/storage/logs
+newlife-api/storage/framework/sessions
+newlife-api/storage/framework/views
+newlife-api/storage/framework/cache
+
