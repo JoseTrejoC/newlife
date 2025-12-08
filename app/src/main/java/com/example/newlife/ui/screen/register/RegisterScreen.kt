@@ -21,6 +21,10 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.foundation.shape.RoundedCornerShape
 import com.example.newlife.R
 import com.example.newlife.ui.validation.validateRegister
+<<<<<<< HEAD
+=======
+import com.example.newlife.ui.dialogs.ConfirmationDialog
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
 
 @Composable
@@ -34,6 +38,10 @@ fun RegisterScreen(
     var usernameError by remember { mutableStateOf<String?>(null) }
     var emailError by remember { mutableStateOf<String?>(null) }
     var passwordError by remember { mutableStateOf<String?>(null) }
+<<<<<<< HEAD
+=======
+    var showDialog by remember { mutableStateOf(false) }
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
     Box(
         modifier = Modifier
@@ -114,7 +122,11 @@ fun RegisterScreen(
                     passwordError = errors["passwordError"]
 
                     if (errors.values.all { it == null }) {
+<<<<<<< HEAD
                         // TODO: acción si todo está correcto
+=======
+                        showDialog = true
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
                     }
                 },
                 modifier = Modifier
@@ -126,6 +138,17 @@ fun RegisterScreen(
                 Text("Regístrate", fontSize = 18.sp)
             }
 
+<<<<<<< HEAD
+=======
+            if (showDialog){
+                ConfirmationDialog(
+                    message = "Tu cuenta se ha registrado exitosamente. Ya puedes iniciar sesión.",
+                    onDismiss = {showDialog = false},
+                    title = "Bienvenido $username"
+                )
+            }
+
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
             Spacer(modifier = Modifier.height(14.dp))
             Text("¿Olvidaste tu contraseña?", color = Color.Gray, fontSize = 14.sp, modifier = Modifier.clickable { onOpenRecoverClicked() })
             Spacer(modifier = Modifier.height(10.dp))

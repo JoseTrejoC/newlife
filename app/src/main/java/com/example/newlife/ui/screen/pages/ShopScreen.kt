@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package com.example.newlife.ui.screens
+=======
+package com.example.newlife.ui.screen.pages
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -9,11 +13,18 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
+<<<<<<< HEAD
+=======
+import androidx.compose.foundation.layout.PaddingValues
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
+<<<<<<< HEAD
 import androidx.compose.foundation.shape.CircleShape
+=======
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
@@ -31,6 +42,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.newlife.R
+<<<<<<< HEAD
+=======
+import com.example.newlife.ui.header.AppHeader
+import com.example.newlife.ui.menu.ProfileMenu
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -49,6 +65,7 @@ fun ShopPage(
             .statusBarsPadding()
             .padding(16.dp)
     ) {
+<<<<<<< HEAD
         // 🔹 Encabezado
         Row(
             modifier = Modifier
@@ -105,6 +122,14 @@ fun ShopPage(
         }
 
         Spacer(modifier = Modifier.height(12.dp))
+=======
+        AppHeader(
+            onOpenProfile = onOpenProfile,
+            onOpenSettings = onOpenSettings
+        )
+        Spacer(modifier = Modifier.height(16.dp))
+
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
         // 🔹 Barra de búsqueda
         OutlinedTextField(
@@ -126,7 +151,11 @@ fun ShopPage(
 
         Spacer(modifier = Modifier.height(16.dp))
 
+<<<<<<< HEAD
         // 🔹 Filtros (selección múltiple con contorno y scroll horizontal)
+=======
+        // 🔹 Filtros
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
         val filters = listOf("Comida", "Ropa", "Juguetes", "Accesorios", "Salud", "Aseo", "Otros")
         Row(
             modifier = Modifier
@@ -140,11 +169,16 @@ fun ShopPage(
                     text = filter,
                     selected = isSelected,
                     onClick = {
+<<<<<<< HEAD
                         selectedFilters = if (isSelected) {
                             selectedFilters - filter
                         } else {
                             selectedFilters + filter
                         }
+=======
+                        selectedFilters =
+                            if (isSelected) selectedFilters - filter else selectedFilters + filter
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
                     }
                 )
             }
@@ -169,8 +203,16 @@ fun ShopPage(
             verticalArrangement = Arrangement.spacedBy(12.dp),
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             modifier = Modifier
+<<<<<<< HEAD
                 .fillMaxSize()
                 .padding(top = 8.dp)
+=======
+                .fillMaxSize(),
+            contentPadding = PaddingValues(
+                top = 4.dp,
+                bottom = 90.dp // 👈 espacio suficiente para el BottomNavigation
+            ),
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
         ) {
             items(productos) { producto ->
                 ProductCardShop(producto)
@@ -178,7 +220,10 @@ fun ShopPage(
         }
     }
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 @Composable
 fun FilterChipShop(text: String, selected: Boolean, onClick: () -> Unit) {
     val borderColor by animateColorAsState(
@@ -211,6 +256,7 @@ fun FilterChipShop(text: String, selected: Boolean, onClick: () -> Unit) {
 @Composable
 fun ProductCardShop(producto: Producto) {
     var isPressed by remember { mutableStateOf(false) }
+<<<<<<< HEAD
     val scale by animateFloatAsState(if (isPressed) 1.08f else 1f)
     val bgColor by animateColorAsState(if (isPressed) Color(0xFFDCDCDC) else Color(0xFFEAEAEA))
 
@@ -220,6 +266,15 @@ fun ProductCardShop(producto: Producto) {
             .background(bgColor)
             .fillMaxWidth()
             .height(190.dp)
+=======
+    val scale by animateFloatAsState(if (isPressed) 0.97f else 1f)
+    val elevation by animateFloatAsState(if (isPressed) 2f else 6f)
+
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(220.dp)
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
             .scale(scale)
             .pointerInput(Unit) {
                 detectTapGestures(
@@ -229,6 +284,7 @@ fun ProductCardShop(producto: Producto) {
                         isPressed = false
                     }
                 )
+<<<<<<< HEAD
             }
     ) {
         Box(
@@ -236,10 +292,20 @@ fun ProductCardShop(producto: Producto) {
                 .fillMaxWidth()
                 .weight(1f)
                 .clip(RoundedCornerShape(topStart = 12.dp, topEnd = 12.dp))
+=======
+            },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White),
+        elevation = CardDefaults.cardElevation(defaultElevation = elevation.dp)
+    ) {
+        Column(
+            modifier = Modifier.fillMaxSize()
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
         ) {
             Image(
                 painter = painterResource(id = producto.imagenRes),
                 contentDescription = producto.nombre,
+<<<<<<< HEAD
                 modifier = Modifier.fillMaxSize(),
                 contentScale = ContentScale.Crop
             )
@@ -263,6 +329,34 @@ fun ProductCardShop(producto: Producto) {
                 fontSize = 13.sp,
                 color = Color.Black
             )
+=======
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(140.dp)
+                    .clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp)),
+                contentScale = ContentScale.Crop
+            )
+
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 8.dp)
+            ) {
+                Text(
+                    text = producto.nombre,
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = Color(0xFF3B3B3B)
+                )
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = producto.precio,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 14.sp,
+                    color = Color(0xFFEB8069)
+                )
+            }
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
         }
     }
 }
@@ -271,4 +365,8 @@ data class Producto(
     val nombre: String,
     val precio: String,
     val imagenRes: Int
+<<<<<<< HEAD
 )
+=======
+)
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e

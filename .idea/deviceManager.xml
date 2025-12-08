@@ -5,7 +5,11 @@
       <list>
         <ColumnSorterState>
           <option name="column" value="Name" />
+<<<<<<< HEAD
           <option name="order" value="ASCENDING" />
+=======
+          <option name="order" value="DESCENDING" />
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
         </ColumnSorterState>
       </list>
     </option>

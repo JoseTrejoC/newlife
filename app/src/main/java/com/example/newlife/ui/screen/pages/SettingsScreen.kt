@@ -1,5 +1,9 @@
 package com.example.newlife.ui.screen.pages
 
+<<<<<<< HEAD
+=======
+import androidx.compose.foundation.Image
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -16,8 +20,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+<<<<<<< HEAD
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+=======
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.newlife.R
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -28,18 +40,39 @@ fun SettingsScreen(onBack: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = {
+<<<<<<< HEAD
                     Text(
                         text = "Ajustes",
                         color = primaryColor,
                         fontWeight = FontWeight.Bold
                     )
+=======
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Image(
+                            painter = painterResource(id = R.drawable.ic_paw),
+                            contentDescription = "Logo",
+                            modifier = Modifier.size(32.dp)
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text(
+                            text = "Ajustes",
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 20.sp,
+                            color = Color(0xFF606060)
+                        )
+                    }
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
                 },
                 navigationIcon = {
                     IconButton(onClick = { onBack() }) {
                         Icon(
                             imageVector = Icons.Default.ArrowBack,
                             contentDescription = "Volver",
+<<<<<<< HEAD
                             tint = primaryColor
+=======
+                            tint = Color(0xFF606060)
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
                         )
                     }
                 },

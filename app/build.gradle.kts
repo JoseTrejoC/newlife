@@ -53,6 +53,16 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.7.3")
     implementation("io.coil-kt:coil-compose:2.4.0")
     implementation("androidx.compose.material:material:1.7.5")
+<<<<<<< HEAD
+=======
+    implementation("androidx.compose.material3:material3:1.3.0")
+    implementation("androidx.compose.animation:animation:1.7.0")
+    implementation("androidx.compose.runtime:runtime:1.7.0")
+    implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.compose.ui.test)
+    implementation(libs.androidx.compose.foundation.layout)
+    implementation(libs.androidx.compose.animation.core)
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

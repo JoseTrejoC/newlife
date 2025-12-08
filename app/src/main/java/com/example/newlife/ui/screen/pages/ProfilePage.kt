@@ -49,7 +49,11 @@ fun ProfileScreen(
                             painter = painterResource(id = R.drawable.ic_paw),
                             contentDescription = "Paw Icon",
                             tint = Color.Black,
+<<<<<<< HEAD
                             modifier = Modifier.size(24.dp)
+=======
+                            modifier = Modifier.size(32.dp)
+>>>>>>> 9fa0860b3291c6bfa8164b91987979b6e8d61c8e
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text("Perfil", fontWeight = FontWeight.ExtraBold, fontSize = 24.sp)
